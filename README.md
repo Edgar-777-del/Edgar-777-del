@@ -19,8 +19,8 @@ I make apps and websites.
 <p><a href="https://edgar-777-del.github.io/donda-controller-assistant/"><b>Download page</b></a></p>
 </td>
 <td width="33%" valign="top">
-<a href="https://crazybuttonsa.web.app/"><img src="images/crazy-button.png" alt="Crazy Button SA"></a>
-<h3><a href="https://crazybuttonsa.web.app/">Crazy Button SA</a></h3>
+<a href="https://github.com/Edgar-777-del/crazy-button-sa"><img src="images/crazy-button.png" alt="Crazy Button SA"></a>
+<h3><a href="https://github.com/Edgar-777-del/crazy-button-sa">Crazy Button SA</a></h3>
 <p>Website and online shop for a streetwear brand from Durban, South Africa.</p>
 <p><a href="https://crazybuttonsa.web.app/"><b>Visit the site</b></a></p>
 </td>
