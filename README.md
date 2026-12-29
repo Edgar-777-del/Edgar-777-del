@@ -26,5 +26,3 @@ I make apps and websites.
 </td>
 </tr>
 </table>
-
-I have a second GitHub account for some of my projects: [nqspqj25t4-png](https://github.com/nqspqj25t4-png).
